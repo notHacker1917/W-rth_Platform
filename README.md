@@ -2,7 +2,7 @@
 
 A professional networking and engineering-talent platform that connects engineering
 students with industry (Würth Elektronik and partner companies). It combines a social
-feed, a jobs and bounty marketplace, project portfolios with GitHub analytics,
+feed, a jobs and bounty marketplace, project portfolios with GitHub analytics, 
 gamification, community groups, an industry news digest, and a role-based admin
 back office. 
 
